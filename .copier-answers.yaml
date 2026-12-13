@@ -1,6 +1,7 @@
 # Changes here will be overwritten by Copier
-_commit: 7fe7299
+_commit: 7a254b7
 _src_path: https://github.com/python-project-templates/base.git
+add_benchmarks: false
 add_docs: false
 add_extension: python
 add_wiki: false
@@ -9,5 +10,5 @@ github: timkpaine
 project_description: A simple helper library with 2 NBConvert exporters for PDF/HTML
     export with no code cells
 project_name: jupyterlab-nbconvert-nocode
-python_version_primary: '3.10'
+python_version_primary: '3.11'
 team: the jupyterlab-nbconvert-nocode authors
