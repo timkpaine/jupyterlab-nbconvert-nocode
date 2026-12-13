@@ -34,11 +34,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Python
-<<<<<<< before updating
-        uses: actions-ext/python/setup@d8fa97566b70553350d6745e8b0a62db2e3c9cae
-=======
         uses: actions-ext/python/setup@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
->>>>>>> after updating
         with:
           version: "3.11"
 
@@ -84,20 +80,12 @@ jobs:
         run: make dist
 
       - name: Test wheel
-<<<<<<< before updating
-        uses: actions-ext/python/test-wheel@d8fa97566b70553350d6745e8b0a62db2e3c9cae
-=======
         uses: actions-ext/python/test-wheel@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
->>>>>>> after updating
         with:
           module: jupyterlab_nbconvert_nocode
 
       - name: Test source distribution
-<<<<<<< before updating
-        uses: actions-ext/python/test-sdist@d8fa97566b70553350d6745e8b0a62db2e3c9cae
-=======
         uses: actions-ext/python/test-sdist@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
->>>>>>> after updating
         with:
           module: jupyterlab_nbconvert_nocode
 
